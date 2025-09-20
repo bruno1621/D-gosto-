@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>D'Gosto - Cozinha Take Away</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; }
+    header { background:#b22222; color:#fff; padding:20px 0; text-align:center; }
+    nav a { color:#fff; text-decoration:none; margin:0 15px; font-weight:bold; }
+    .container { max-width:800px; margin:30px auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.08);}
+    h2 { color:#b22222; }
+    .menu-item { border-bottom:1px solid #eee; padding:10px 0; }
+    .menu-item:last-child { border-bottom:none; }
+    .pedido-form { margin-top:30px; }
+    label { display:block; margin-top:10px; }
+    input, textarea, select { width:100%; padding:8px; margin-top:5px; border-radius:4px; border:1px solid #ccc;}
+    button { background:#b22222; color:#fff; border:none; padding:10px 20px; border-radius:4px; cursor:pointer; margin-top:10px;}
+    button:hover { background:#800000; }
+    footer { text-align:center; color:#555; margin:30px 0 10px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>D'Gosto - Cozinha Take Away</h1>
+    <nav>
+      <a href="#menu">Cardápio</a>
+      <a href="#pedido">Fazer Pedido</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+  <div class="container">
+    <section id="menu">
+      <h2>Cardápio</h2>
+      <div class="menu-item">
+        <strong>Frango Grelhado</strong> - R$25,00<br>
+        <span>Acompanha arroz, batata frita e salada.</span>
+      </div>
+      <div class="menu-item">
+        <strong>Feijoada</strong> - R$30,00<br>
+        <span>Feijão preto, carnes, arroz e couve.</span>
+      </div>
+      <div class="menu-item">
+        <strong>Lasanha de Carne</strong> - R$28,00<br>
+        <span>Lasanha caseira, molho especial.</span>
+      </div>
+    </section>
+    <section id="pedido" class="pedido-form">
+      <h2>Faça seu Pedido</h2>
+      <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+        
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" required>
+        
+        <label for="prato">Prato desejado:</label>
+        <select id="prato" name="prato" required>
+          <option value="">Selecione...</option>
+          <option value="Frango Grelhado">Frango Grelhado</option>
+          <option value="Feijoada">Feijoada</option>
+          <option value="Lasanha de Carne">Lasanha de Carne</option>
+        </select>
+        
+        <label for="mensagem">Observações:</label>
+        <textarea id="mensagem" name="mensagem" rows="3"></textarea>
+        
+        <button type="submit">Enviar Pedido</button>
+      </form>
+    </section>
+    <section id="contato" style="margin-top:40px;">
+      <h2>Contato</h2>
+      <p>WhatsApp: (99) 99999-9999<br>
+      Email: contato@dgosto.com.br</p>
+      <p>Endereço: Rua dos Sabores, 123 - Centro, Sua Cidade</p>
+    </section>
+  </div>
+  <footer>
+    &copy; 2025 D'Gosto - Cozinha Take Away. Todos os direitos reservados.
+  </footer>
+</body>
+</html>
